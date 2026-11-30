@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Name: Madison McKinney | Date: November 27, 2026 | Description: Defines one full student search result row. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/searchStudentDetailsTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#17324D"
+        android:textSize="15sp"
+        android:lineSpacingExtra="3dp" />
+</LinearLayout>
